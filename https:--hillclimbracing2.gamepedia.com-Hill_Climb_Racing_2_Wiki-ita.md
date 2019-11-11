@@ -1,1 +1,1 @@
-Welcome to the dfg wiki!
+### Benvenuto nel Wiki ufficiale Hill Climb Racing
